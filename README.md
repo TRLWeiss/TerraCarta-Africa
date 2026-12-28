@@ -4,7 +4,9 @@
 
 ## [Open the Africa Atlas ↗　在线阅读《山河图鉴》非洲卷](https://trlweiss.github.io/TerraCarta-Africa/)
 
-Explore **30 stops** through **62 in-game photographs**, geological sections and six navigable rivers. Switch between English and 中文 in the atlas. No download required.
+Explore **30 stops** through **62 in-game photographs**, geological sections and six river routes. Switch between English and 中文 in the atlas. No download required.
+
+**[Browse the 4K renders · 查看 4K 存档渲染](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#congo)**　[Ennedi](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#ennedi) · [Kilimanjaro](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#kilimanjaro) · [Zanzibar](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#zanzibar) · [Full relief map](docs/africa-overview.jpg)
 
 [Download the continent](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-1.2.1-Java-1.12.2.zip) · [Download the offline field guide](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Atlas.zip) · [All release files and checksums](https://github.com/TRLWeiss/TerraCarta-Africa/releases/tag/v1.2.1)
 
@@ -35,10 +37,10 @@ In **Trails** the world border moves to each chosen play area. Use the book to j
 
 解压后把含 `level.dat` 的文件夹放进 `saves`，用 Java 版 1.12.2 打开。右键手册选择中文，按 T 点聊天菜单，输入 `/function tc:menu` 可重新打开。试玩版的世界边界随站点移动，建议单人游玩。
 
-[在线打开《山河图鉴》非洲卷](https://trlweiss.github.io/TerraCarta-Africa/)，点击观景点即可查看光影实景、岩层和航道，复制对应的传送指令。离线阅读可下载 [HTML 压缩包](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Atlas.zip)，解压后用浏览器打开。
+[在线打开《山河图鉴》非洲卷](https://trlweiss.github.io/TerraCarta-Africa/)，点击观景点即可查看光影实景、岩层和航道，复制对应的传送指令。[4K 存档渲染](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#congo)使用岩彩材质和独立光照，点击放大图标可打开原图。离线阅读可下载 [HTML 压缩包](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Atlas.zip)，解压后用浏览器打开。
 
 ## Credits
 
-Terrain design and fieldwork by TRLWeiss / TerraCarta. Custom terrain and export tools with AI-assisted programming. The photographs were taken in Minecraft. The overview uses block heights, surface materials, biome IDs and water depths from the published Africa save. Data sources include NOAA ETOPO 2022, Natural Earth and the Köppen–Geiger climate classification. The save contains detailed geographic credits and licensing information in `地理资料.txt`.
+Terrain design and fieldwork by TRLWeiss / TerraCarta. Custom terrain and export tools with AI-assisted programming. The 62 photographs were taken in Minecraft. The 4K views were rendered separately from the save with our Ochre textures and custom ray-traced lighting. The overview uses block heights, surface materials, biome IDs and water depths from the published Africa save. Data sources include NOAA ETOPO 2022, Natural Earth and the Köppen–Geiger climate classification. The save contains detailed geographic credits and licensing information in `地理资料.txt`.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
