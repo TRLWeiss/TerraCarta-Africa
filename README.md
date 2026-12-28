@@ -1,0 +1,36 @@
+# TerraCarta · Africa 1.2.1
+
+**Minecraft Java Edition 1.12.2 · Vanilla · Creative · English / 中文**
+
+Start on the forested slopes of Kilimanjaro. Look into the ice-lined crater at Kibo, cross the grasslands of the Serengeti, then follow the Congo by boat. The field book takes you to 30 viewpoints across Africa and Madagascar.
+
+[Download the continent](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-1.2.1-Java-1.12.2.zip) · [Download the offline field guide](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Atlas.zip) · [All release files and checksums](https://github.com/TRLWeiss/TerraCarta-Africa/releases/tag/v1.2.1)
+
+| Edition | Where you can go | What you get |
+| --- | --- | --- |
+| Africa | Continuous terrain inside a 10,240 × 10,240 block ocean frame | 30 stops, 91 maps, 6 river routes |
+| Africa Trails | Seven separate areas taken from the same terrain | 14 stops, 43 maps, 2 short river reaches |
+| Africa Atlas | An offline illustrated guide to the full continent | In-game photographs, cross sections, coordinates and commands |
+
+## Getting started
+
+1. Extract the **folder containing level.dat** into your Minecraft installation's `saves` folder. Keep the region and data folders together.
+2. In Java Edition **1.12.2**, open the world in single-player. No Forge installation, resource pack or shader is required.
+3. Right-click the field book to pick a route. Press **T** to use the chat menu. Type `/function tc:menu` to reopen it or `/function tc:book` for a new book.
+4. At a river choose **Bank**, then **Build** and a deck width of 3, 5, 7 or 9 blocks. Choose **Boat** and **Launch** to place a boat. Right-click the boat to board it.
+
+In **Trails** the world border moves to each chosen play area. Use the book to jump between areas. In the full edition you can fly, walk or sail between them. The 1:1000 horizontal scale means about one kilometre per block at the equator. Vertical relief and channel widths are designed for play.
+
+## 中文说明
+
+完整版收录非洲大陆、马达加斯加与部分近海岛屿，包含 30 个观景点、91 张手持地图及六条河流航线。试游版从同一份地形中选出七处独立区域，保留 14 个机位、43 张手持地图，以及尼罗河与刚果河的局部试桥河段。两个存档可分别安装。
+
+解压后把含 `level.dat` 的文件夹放进 `saves`，用 Java 版 1.12.2 打开。右键手册选择中文，按 T 点聊天菜单，输入 `/function tc:menu` 可重新打开。试玩版的世界边界随站点移动，建议单人游玩。
+
+《山河图鉴》非洲卷是独立的离线 HTML。解压后用现代浏览器打开，选择观景点即可查看游戏实景、岩层与航道，复制对应的传送指令。
+
+## Credits
+
+Terrain design and fieldwork by TRLWeiss / TerraCarta. Custom terrain and export tools with AI-assisted programming. The photographs were taken in Minecraft. Data sources include NOAA ETOPO 2022, Natural Earth and the Köppen–Geiger climate classification. The save contains detailed geographic credits and licensing information in `地理资料.txt`.
+
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
