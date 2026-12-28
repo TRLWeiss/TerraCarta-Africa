@@ -6,6 +6,8 @@ Start on the forested slopes of Kilimanjaro. Look into the ice-lined crater at K
 
 [Download the continent](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-1.2.1-Java-1.12.2.zip) · [Download the offline field guide](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Atlas.zip) · [All release files and checksums](https://github.com/TRLWeiss/TerraCarta-Africa/releases/tag/v1.2.1)
 
+[Explore the 12 in-game photographs on Planet Minecraft](https://www.planetminecraft.com/project/africa-at-1-1000-terracarta-java-1-12-2/) · [Download Africa Trails (14.6 MB)](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Trails-1.2.1.zip)
+
 | Edition | Where you can go | What you get |
 | --- | --- | --- |
 | Africa | Continuous terrain inside a 10,240 × 10,240 block ocean frame | 30 stops, 91 maps, 6 river routes |
