@@ -4,13 +4,15 @@
 
 ## [Open the Africa Atlas ↗　在线阅读《山河图鉴》非洲卷](https://trlweiss.github.io/TerraCarta-Africa/)
 
-Explore **30 stops** through **62 in-game photographs**, geological sections and six river routes. Switch between English and 中文 in the atlas. No download required.
+Visit **30 stops** with **62 in-game photographs**, rock profiles and six river routes. Click the map to open the atlas or pick a scene below it for a 4K view. 免下载，支持中英文。
 
-**[Browse the 4K renders · 查看 4K 存档渲染](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#congo)**　[Ennedi](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#ennedi) · [Kilimanjaro](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#kilimanjaro) · [Zanzibar](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#zanzibar) · [Full relief map](docs/africa-overview.jpg)
+**[All 30 stops in 4K · 浏览 30 站 4K 存档渲染](https://trlweiss.github.io/TerraCarta-Africa/?view=4k#congo)** · [Full-size terrain map · 地形大图](https://trlweiss.github.io/TerraCarta-Africa/africa-overview.jpg)
 
 [Download the continent](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-1.2.1-Java-1.12.2.zip) · [Download the offline field guide](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Atlas.zip) · [All release files and checksums](https://github.com/TRLWeiss/TerraCarta-Africa/releases/tag/v1.2.1)
 
 [![Open the interactive Africa Atlas. Shaded relief of Africa and Madagascar drawn from the Minecraft save.](docs/africa-overview.jpg)](https://trlweiss.github.io/TerraCarta-Africa/)
+
+<p align="center"><a href="https://trlweiss.github.io/TerraCarta-Africa/?view=4k#kilimanjaro"><img src="docs/previews/kilimanjaro.webp" width="32%" alt="Kilimanjaro above the forest | 乞力马扎罗山"></a> <a href="https://trlweiss.github.io/TerraCarta-Africa/?view=4k#ennedi"><img src="docs/previews/ennedi.webp" width="32%" alt="Sunlight through the Ennedi arch | 恩内迪石拱"></a> <a href="https://trlweiss.github.io/TerraCarta-Africa/?view=4k#congo"><img src="docs/previews/congo.webp" width="32%" alt="Last light on the Congo River | 刚果河晚照"></a></p>
 
 Start on the forested slopes of Kilimanjaro. Look into the ice-lined crater at Kibo, cross the grasslands of the Serengeti, then follow the Congo by boat. The field book takes you to 30 viewpoints across Africa and Madagascar.
 
@@ -41,6 +43,6 @@ In **Trails** the world border moves to each chosen play area. Use the book to j
 
 ## Credits
 
-Terrain design and fieldwork by TRLWeiss / TerraCarta. Custom terrain and export tools with AI-assisted programming. The 62 photographs were taken in Minecraft. The 4K views were rendered separately from the save with our Ochre textures and custom ray-traced lighting. The overview uses block heights, surface materials, biome IDs and water depths from the published Africa save. Data sources include NOAA ETOPO 2022, Natural Earth and the Köppen–Geiger climate classification. The save contains detailed geographic credits and licensing information in `地理资料.txt`.
+Terrain design and fieldwork by TRLWeiss / TerraCarta. Custom terrain and export tools with AI-assisted programming. The 62 photographs were taken in Minecraft. Each stop in the online edition also has a 4K view rendered from the save with our Ochre textures and custom ray-traced lighting. The overview uses block heights, surface materials, biome IDs and water depths from the published Africa save. Data sources include NOAA ETOPO 2022, Natural Earth and the Köppen–Geiger climate classification. The save contains detailed geographic credits and licensing information in `地理资料.txt`.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
