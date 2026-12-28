@@ -2,17 +2,23 @@
 
 **Minecraft Java Edition 1.12.2 · Vanilla · Creative · English / 中文**
 
-Start on the forested slopes of Kilimanjaro. Look into the ice-lined crater at Kibo, cross the grasslands of the Serengeti, then follow the Congo by boat. The field book takes you to 30 viewpoints across Africa and Madagascar.
+## [Open the Africa Atlas ↗　在线阅读《山河图鉴》非洲卷](https://trlweiss.github.io/TerraCarta-Africa/)
+
+Explore **30 stops** through **62 in-game photographs**, geological sections and six navigable rivers. Switch between English and 中文 in the atlas. No download required.
 
 [Download the continent](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-1.2.1-Java-1.12.2.zip) · [Download the offline field guide](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Atlas.zip) · [All release files and checksums](https://github.com/TRLWeiss/TerraCarta-Africa/releases/tag/v1.2.1)
 
-[Explore the 12 in-game photographs on Planet Minecraft](https://www.planetminecraft.com/project/africa-at-1-1000-terracarta-java-1-12-2/) · [Download Africa Trails (14.6 MB)](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Trails-1.2.1.zip)
+[![Open the interactive Africa Atlas. Shaded relief of Africa and Madagascar drawn from the Minecraft save.](docs/africa-overview.jpg)](https://trlweiss.github.io/TerraCarta-Africa/)
+
+Start on the forested slopes of Kilimanjaro. Look into the ice-lined crater at Kibo, cross the grasslands of the Serengeti, then follow the Congo by boat. The field book takes you to 30 viewpoints across Africa and Madagascar.
+
+[View the map on Planet Minecraft](https://www.planetminecraft.com/project/africa-at-1-1000-terracarta-java-1-12-2/) · [Download Africa Trails (14.6 MB)](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Trails-1.2.1.zip)
 
 | Edition | Where you can go | What you get |
 | --- | --- | --- |
 | Africa | Continuous terrain inside a 10,240 × 10,240 block ocean frame | 30 stops, 91 maps, 6 river routes |
 | Africa Trails | Seven separate areas taken from the same terrain | 14 stops, 43 maps, 2 short river reaches |
-| Africa Atlas | An offline illustrated guide to the full continent | In-game photographs, cross sections, coordinates and commands |
+| [Africa Atlas](https://trlweiss.github.io/TerraCarta-Africa/) | Read online or save the offline edition | In-game photographs, cross sections, coordinates and commands |
 
 ## Getting started
 
@@ -29,10 +35,10 @@ In **Trails** the world border moves to each chosen play area. Use the book to j
 
 解压后把含 `level.dat` 的文件夹放进 `saves`，用 Java 版 1.12.2 打开。右键手册选择中文，按 T 点聊天菜单，输入 `/function tc:menu` 可重新打开。试玩版的世界边界随站点移动，建议单人游玩。
 
-《山河图鉴》非洲卷是独立的离线 HTML。解压后用现代浏览器打开，选择观景点即可查看游戏实景、岩层与航道，复制对应的传送指令。
+[在线打开《山河图鉴》非洲卷](https://trlweiss.github.io/TerraCarta-Africa/)，点击观景点即可查看光影实景、岩层和航道，复制对应的传送指令。离线阅读可下载 [HTML 压缩包](https://github.com/TRLWeiss/TerraCarta-Africa/releases/download/v1.2.1/TerraCarta-Africa-Atlas.zip)，解压后用浏览器打开。
 
 ## Credits
 
-Terrain design and fieldwork by TRLWeiss / TerraCarta. Custom terrain and export tools with AI-assisted programming. The photographs were taken in Minecraft. Data sources include NOAA ETOPO 2022, Natural Earth and the Köppen–Geiger climate classification. The save contains detailed geographic credits and licensing information in `地理资料.txt`.
+Terrain design and fieldwork by TRLWeiss / TerraCarta. Custom terrain and export tools with AI-assisted programming. The photographs were taken in Minecraft. The overview uses block heights, surface materials, biome IDs and water depths from the published Africa save. Data sources include NOAA ETOPO 2022, Natural Earth and the Köppen–Geiger climate classification. The save contains detailed geographic credits and licensing information in `地理资料.txt`.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
